@@ -1,0 +1,20 @@
+[
+  {
+    "dishId": "d1",
+    "dishName": "Butter Chicken",
+    "imageUrl": "https://www.indianhealthyrecipes.com/wp-content/uploads/2023/04/butter-chicken-recipe.jpg",
+    "isPublished": false
+  },
+  {
+    "dishId": "d2",
+    "dishName": "Masala Dosa",
+    "imageUrl": "https://palatesdesire.com/wp-content/uploads/2022/09/Mysore-masala-dosa-recipe@palates-desire-500x500.jpg",
+    "isPublished": false
+  },
+  {
+    "dishId": "d3",
+    "dishName": "Paneer Tikka",
+    "imageUrl": "https://lentillovingfamily.com/wp-content/uploads/2025/08/paneer-tikka-2.jpg",
+    "isPublished": true
+  }
+]
